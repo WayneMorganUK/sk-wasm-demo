@@ -294,3 +294,4 @@ This demo project is licensed under the MIT License.
 
 **Happy coding! 🚀** Enjoy the power of Rust in your SvelteKit applications!
 # sk-wasm-demo
+# sk-wasm-demo
